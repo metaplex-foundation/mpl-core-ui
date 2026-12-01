@@ -4901,11 +4901,11 @@ __metadata:
   linkType: hard
 
 "@tiptap/core@npm:^2.1.16":
-  version: 2.1.16
-  resolution: "@tiptap/core@npm:2.1.16"
+  version: 2.27.3
+  resolution: "@tiptap/core@npm:2.27.3"
   peerDependencies:
-    "@tiptap/pm": ^2.0.0
-  checksum: a5c36de1249127b37623f1d8c3d106163f29db2070bfc250af237ba1796d2eeb54e457f0e4839f176d3d43a13f2aaeb2436139bd109c602a4b02b97a98995744
+    "@tiptap/pm": ^2.7.0
+  checksum: 68c948d27c6013ce1cd5e00706b479039024ac7c07c8d2f0887a06c70a7b70bd60a9fb7a8bb59d09921659d9a3c7637bb6eb362e497f2cbc33f6265f9e84869f
   languageName: node
   linkType: hard
 
